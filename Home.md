@@ -6,16 +6,16 @@ TabbyChat is a client-side mod for Minecraft that aims to make the multiplayer c
 
 The primary feature of TabbyChat is to organize chat messages into different channels, and to represent those channels via [tab-like buttons](wiki/Tabs) displayed above the chat interface.  There are several different ways to configure TabbyChat to organize chat, including:
 * Auto-searching for new chat channels or PM messages
-* Selecting the appropriate Chat-Channel delimiters and manually creating the desired tabs
-* Using custom filters to direct messages matching the desired expression to a specific tab
+* Selecting the appropriate Chat-Channel delimiters and manually creating the desired [tabs](wiki/Tabs)
+* Using custom filters to direct messages matching the desired expression to a specific [tab](wiki/Tabs)
 
 ### Custom Filters
 
 Custom filters allow the user to tell TabbyChat to perform various actions when a chat message matches the defined Regular Expression.  These actions include the following:
 * Highlight the matching text (with color and/or formatting)
 * Play a notification sound
-* Send the message to a specific tab
-* Send the message to all tabs
+* Send the message to a specific [tab](wiki/Tabs)
+* Send the message to all [tabs](wiki/Tabs)
 * Prevent the message from displaying
 
 ## Additional Features
@@ -27,9 +27,9 @@ Custom filters allow the user to tell TabbyChat to perform various actions when 
 * Force Unicode font rendering
 * Interactive scroll bar
 * Dynamically movable/resizable chat box
-* Customize the number of messages retained (displayed) for each tab
+* Customize the number of messages retained (displayed) for each [tab](wiki/Tabs)
 * Customize the length of time a message remains on-screen during normal gameplay
-* Each tab can have a 'command prefix' that can be applied to your messages
+* Each tab can have a ['command prefix'](wiki/Tabs) that can be applied to your messages
 * Multi-line chat with configurable transmission delay
 * New mouse controls and Key-binds added for interacting with TabbyChat
 
