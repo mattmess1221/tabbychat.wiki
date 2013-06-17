@@ -4,7 +4,7 @@ TabbyChat is a client-side mod for Minecraft that aims to make the multiplayer c
 
 ## Features
 
-The primary feature of TabbyChat is to organize chat messages into different channels, and to represent those channels via tab-like buttons displayed above the chat interface.  There are several different ways to configure TabbyChat to organize chat, including:
+The primary feature of TabbyChat is to organize chat messages into different channels, and to represent those channels via [tab-like buttons](https://github.com/rocketman10404/tabbychat/wiki/Tabs) displayed above the chat interface.  There are several different ways to configure TabbyChat to organize chat, including:
 * Auto-searching for new chat channels or PM messages
 * Selecting the appropriate Chat-Channel delimiters and manually creating the desired tabs
 * Using custom filters to direct messages matching the desired expression to a specific tab
