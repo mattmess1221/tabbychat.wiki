@@ -31,4 +31,5 @@ Custom filters allow the user to tell TabbyChat to perform various actions when 
 * Customize the length of time a message remains on-screen during normal gameplay
 * Each tab can have a 'command prefix' that can be applied to your messages
 * Multi-line chat with configurable transmission delay
+* New mouse controls and Key-binds added for interacting with TabbyChat
 
