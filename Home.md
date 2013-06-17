@@ -20,7 +20,7 @@ Custom filters allow the user to tell TabbyChat to perform various actions when 
 
 ## Additional Features
 
-* Unread Message Notifications
+* [Unread Message Notifications](wiki/Unread-Notifications)
 * Timestamps prefixed to chat messages
 * Suppress spammed chat messages
 * Log all chat to disk
