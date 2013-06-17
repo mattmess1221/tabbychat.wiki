@@ -3,7 +3,7 @@
 Example of tabs displayed above chatbox
 ***
 
-The tabs displayed above the chat box represent the different containers for chat messages.  They are only displayed when the chat box  is 'focused' (i.e. by hitting 't' or '/', depending on configured client keybinds).  To 'activate' a different tab (display its chat), simply click on  it.  Multiple tabs can be activated by holding down the Control key while clicking.  Tabs can be deleted altogether by holding down Shift while clicking.  The currently-active tabs are displayed in blue while tabs containing unread chat are red (this is cleared by activating the tab).
+The tabs displayed above the chat box represent the different containers for chat messages.  They are only displayed when the chat box  is 'focused' (i.e. by hitting 't' or '/', depending on configured client keybinds).  To 'activate' a different tab (display its chat), simply click on  it.  Multiple tabs can be activated by holding down the Control key while clicking.  Tabs can be deleted altogether by holding down Shift while clicking.  The currently-active tabs are displayed in blue while tabs containing [unread chat](wiki/Unread-Notifications) are red (this is cleared by activating the tab).
 
 The Master tab, denoted by an asterisk, is a special case and exempt from most of the rules that are applied to the other tabs.  Every chat message will always be sent to the master tab, with no exception.  The master tab will never display any unread notifications.  Additionally, the master tab cannot be deleted, and it always displays first in order.  Shift-clicking on the master tab results in the settings interface for TabbyChat being displayed.
 ***
