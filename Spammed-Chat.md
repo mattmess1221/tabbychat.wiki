@@ -6,4 +6,4 @@
 
 ![spammed chat](http://i.imgur.com/dT0D7Ln.png)
 
-A check is performed for message content equality (minus any present timestamps) on a [tab](wiki/Tabs) by tab basis.  If two consecutive messages are equal, a counter is appended to the end of the message instead of displaying the new message.
+A check is performed for message content equality (minus any present timestamps) on a [tab](wiki/Tabs)-by-tab basis.  If two consecutive messages are equal, a counter is appended to the end of the message instead of displaying the new message.
