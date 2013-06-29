@@ -6,7 +6,7 @@ The general settings are saved in a file called 'general.cfg', which can typical
 
 #### TabbyChat Enabled
 ***
-When enabled, TabbyChat provides the full functionality described here and throughout the rest of this documentation.  However, when disabled, TabbyChat will do it's best to affect as little as possible, restoring nearly all the behavior of vanilla Minecraft.  When disabled, the "*" [tab](wiki/Tabs) will still appear to allow continued access to the TabbyChat settings such that it could be re-enabled.
+When enabled, TabbyChat provides the full functionality described here and throughout the rest of this documentation.  However, when disabled, TabbyChat will do it's best to affect as little as possible, restoring nearly all the behavior of vanilla Minecraft.  When disabled, the "*" [tab](Tabs) will still appear to allow continued access to the TabbyChat settings such that it could be re-enabled.
 
 #### Log Chat to File
 ***
