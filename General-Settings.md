@@ -18,12 +18,12 @@ will be placed in the chat log to note the change.
 
 ##### Timestamp Chat
 ***
-See the [Timestamps](/Timestamps) page for more info.
+See the [Timestamps](Timestamps) page for more info.
 
 #### Consolidate spammed chat
 ***
-See the [Spammed Chat](/Spammed-Chat) page for more info.
+See the [Spammed Chat](Spammed-Chat) page for more info.
 
 #### Default unread notification flashing
 ***
-See the [Unread Notifications](/Unread-Notifications) page for more info.
+See the [Unread Notifications](Unread-Notifications) page for more info.
