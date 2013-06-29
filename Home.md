@@ -24,7 +24,7 @@ Custom filters allow the user to tell TabbyChat to perform various actions when 
 * [Timestamps](wiki/Timestamps) prepended to chat messages
 * Suppress [spammed chat](wiki/Spammed-Chat) messages
 * Log all chat to disk [with timestamps](wiki/Timestamps)
-* Force Unicode font rendering
+* Force [Unicode font rendering](wiki/Unicode-Rendering)
 * Interactive scroll bar
 * Dynamically movable/resizable chat box
 * Customize the number of messages retained (displayed) for each [tab](wiki/Tabs)
