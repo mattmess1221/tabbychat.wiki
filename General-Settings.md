@@ -27,4 +27,3 @@ See the [Spammed Chat](wiki/Spammed-Chat) page for more info.
 #### Default unread notification flashing
 ***
 See the [Unread Notifications](wiki/Unread-Notifications) page for more info.
-
