@@ -13,6 +13,6 @@ The Master tab, denoted by an asterisk, is a special case and exempt from most o
 
 The tab settings window can be accessed by Right-clicking on a tab (excluding the master).  This window will contain the name of the tab displayed at the very top (which cannot be changed).  The settings that can be configured through this window are as follows:
 * Alias: An alternate display name for the tab
-* [Unread Notifications](wiki/Unread-Notifications): Enable/Disable unread notifications for this tab here
+* [Unread Notifications](Unread-Notifications): Enable/Disable unread notifications for this tab here
 * Chat command prefix: If this tab is the only one currently active and the chat interface is entered (e.g. by hitting "t"), the contents of this box (followed by a space) will be automatically entered into the chat input box, and placed at the beginning of each transmission for multi-line messages that require multiple transmissions.
 * Position: Use the "<<" and ">>" keys to change the order this tab is displayed in.  Note that no tab besides the master tab can be in position #1.
