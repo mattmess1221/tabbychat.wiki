@@ -36,7 +36,7 @@ Custom filters allow the user to tell TabbyChat to perform various actions when 
 ## Settings Interface
 
 All TabbyChat settings are accessed and managed through the graphical settings interface.  These settings are split into the following categories:
-* General settings
+* [General settings](wiki/General-Settings)
 * Server settings
 * Custom Filter management
 * Advanced settings
