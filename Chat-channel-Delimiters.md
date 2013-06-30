@@ -9,7 +9,7 @@ The Chat-channel delimiter setting allows you to tell TabbyChat what type of cha
 Additionally, a color and/or format may be specified for these delimiters.  If these are un-checked, TabbyChat will ignore any color and formatting codes encountered.  If these are specified, TabbyChat will enforce that at least the first delimiter portion have this color and formatting applied to be considered a potential chat channel delimiter.  In the previous example, the white/default color could've been specified to ignore occurrences of [Server] and [Announcement], since those contained pink delimiters.
 
 The following delimiter choices are available:
-* Angles - **<Channel>**
+* Angles - **\<Channel\>**
 * Braces - **{Channel}**
 * Brackets - **[Channel]**
 * Parenthesis - **(Channel)**
