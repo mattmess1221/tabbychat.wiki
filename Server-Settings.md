@@ -11,7 +11,7 @@ When this setting is on, TabbyChat will attempt to discover existing chat channe
 * **From OtherPlayer:** and **To OtherPlayer:**
 * **OtherPlayer whispers to you** and **You whisper to OtherPlayer**
 * **[OtherPlayer->MyName]** and **[MyName->OtherPlayer]**
-Should a private message be discovered, a new [tab](Tabs) will be created with the other player's name, and that [tab](Tabs) will have a pre-defined chat command prefix of "/msg OtherPlayer ".
+Should a private message be discovered, a new [tab](Tabs) will be created with the other player's name, and that [tab](Tabs) will have a pre-defined chat [command prefix](Tabs#tab-settings) of "/msg OtherPlayer ".
 
 When this setting is off, TabbyChat will no longer create new tabs unless explicitly told to.  TabbyChat will continue to scan incoming messages according to the delimiter settings for specified chat channels, but only to direct chat to currently-existing [tabs](Tabs).  Newly-discovered chat channels will be ignored, as will private messages.
 
