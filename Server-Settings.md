@@ -17,7 +17,7 @@ When this setting is off, TabbyChat will no longer create new tabs unless explic
 
 #### Chat-channel delimiters
 ***
-dedicated page
+See the [Chat-channel Delimiters](Chat-channel-Delimiters) page for more info
 
 #### Default channels
 ***
