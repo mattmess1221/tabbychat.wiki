@@ -2,7 +2,7 @@ Chat-channel delimiters refers to the type of characters used in the server's co
 
 ![example chat](http://i.imgur.com/TlVCw.png)
 
-Ignoring the timestamps, we can see several different chat channels, with each channel name surrounded by bracket characters: specifically \[g\] (global chat) and \[MOD\] (moderator chat), as well as \[Server\] and \[Announcement\] (for automated messages).
+Ignoring the timestamps, we can see several different chat channels, with each channel name surrounded by bracket characters: specifically \[g\] \(global chat\) and \[MOD\] \(moderator chat\), as well as \[Server\] and \[Announcement\] \(for automated messages\).
 
 The Chat-channel delimiter setting allows you to tell TabbyChat what type of characters to look out for when attempting to identify chat channels.  In the previous example, "Brackets" would obviously be the correct choice.  When attempting to parse chat channels from messages, TabbyChat will assume the chat channel to be the very first portion of a chat message (again, ignoring timestamps if displayed).
 
