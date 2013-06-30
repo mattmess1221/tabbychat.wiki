@@ -23,8 +23,8 @@ dedicated page
 ***
 This field should contain a comma-separated list of chat channel names for which you want tabs to be created immediately (either on applying the settings or server-connect), prior to receiving any messages for those channels.  This would primarily be used for one of two purposes:
 * Help control the display order of [tabs](Tabs) (this can now be done in the chat channel settings)
-* Create [tabs](Tabs) to catch chat for new channels when [Auto-search](Server-Settings#Auto-search-for-new-channels) is off
+* Create [tabs](Tabs) to catch chat for new channels when [Auto-search](Server-Settings#auto-search-for-new-channels) is off
 
 #### Ignored channels
 ***
-Similarly to Default channels, this should contain a list of comma-separated channel names.  This functionality is primarily used when [Auto-search](Server-Settings#Auto-search-for-new-channels) is on.  Channels listed here will be ignored if the Auto-search discovers them as a new channel (Note: in many cases, these aren't actually channels, but instead broadcasts, announcements, etc.)
+Similarly to Default channels, this should contain a list of comma-separated channel names.  This functionality is primarily used when [Auto-search](Server-Settings#auto-search-for-new-channels) is on.  Channels listed here will be ignored if the Auto-search discovers them as a new channel (Note: in many cases, these aren't actually channels, but instead broadcasts, announcements, etc.)
