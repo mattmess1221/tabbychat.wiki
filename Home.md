@@ -40,6 +40,6 @@ All TabbyChat settings are accessed and managed through the graphical settings i
 * [Server settings](wiki/Server-Settings)
 * Custom Filter management
 * Advanced settings
-* Chat Channel settings
+* [Chat Channel settings](wiki/Tabs#tab-settings)
 
 ## Mouse/Keyboard Controls
