@@ -5,8 +5,8 @@ TabbyChat is a client-side mod for Minecraft that aims to make the multiplayer c
 ## Primary Features
 
 The primary feature of TabbyChat is to organize chat messages into different channels, and to represent those channels via [tab-like buttons](wiki/Tabs) displayed above the chat interface.  There are several different ways to configure TabbyChat to organize chat, including:
-* Auto-searching for new chat channels or PM messages
-* Selecting the appropriate Chat-Channel delimiters and manually creating the desired [tabs](wiki/Tabs)
+* [Auto-searching](wiki/Server-Settings#auto-search-for-new-channels) for new chat channels or PM messages
+* Selecting the appropriate Chat-Channel delimiters and [manually creating](wiki/Server-Settings#default-channels) the desired [tabs](wiki/Tabs)
 * Using custom filters to direct messages matching the desired expression to a specific [tab](wiki/Tabs)
 
 ##### Custom Filters
@@ -29,7 +29,7 @@ Custom filters allow the user to tell TabbyChat to perform various actions when 
 * Dynamically movable/resizable chat box
 * Customize the number of messages retained (displayed) for each [tab](wiki/Tabs)
 * Customize the length of time a message remains on-screen during normal gameplay
-* Each tab can have a ['command prefix'](wiki/Tabs) that can be applied to your messages
+* Each tab can have a ['command prefix'](wiki/Tabs#tab-settings) that can be applied to your messages
 * Multi-line chat with configurable transmission delay
 * New mouse controls and Key-binds added for interacting with TabbyChat
 
@@ -37,7 +37,7 @@ Custom filters allow the user to tell TabbyChat to perform various actions when 
 
 All TabbyChat settings are accessed and managed through the graphical settings interface.  These settings are split into the following categories:
 * [General settings](wiki/General-Settings)
-* Server settings
+* [Server settings](wiki/Server-Settings)
 * Custom Filter management
 * Advanced settings
 * Chat Channel settings
