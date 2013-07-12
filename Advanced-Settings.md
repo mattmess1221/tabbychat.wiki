@@ -12,7 +12,7 @@ Acceptable values here are 0-99.  This setting helps keep the [auto-searching al
 
 #### Multi-chat send delay
 ***
-See Multi-line chat for more info
+See [Multi-line chat](Multi-line-Chat) for more info
 
 #### Unfocused Height
 ***
