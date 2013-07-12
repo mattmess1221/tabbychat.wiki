@@ -2,18 +2,22 @@ The 'Server' settings menu contains settings directly involved with chat handlin
 
 The server settings are saved in a file called 'server.cfg' located in a separate folder for each server.  These folders can be found in _.minecraft/config/tabbychat_.  These folders are named after the server hostname or IP, which is displayed in the multiplayer selection screen in dark gray on the bottom line for each server.  In cases where a port number is specified, the use of the colon character is avoided (as it can cause issues in some operating systems), and the port number is instead surrounded by parenthesis.
 
-![Server Settings](http://i.imgur.com/LJO2bwH.png)
+![Server Settings](http://i.imgur.com/q5c1A3y.png)
 
 #### Auto-search for new channels
 ***
-When this setting is on, TabbyChat will attempt to discover existing chat channels by assuming a particular message format, partially configured by the delimiter settings in this menu.  When a new chat channel is discovered, a new [tab](Tabs) is created for that channel, and matching messages will be displayed there.  Additionally, TabbyChat will also attempt to catch private messages by checking for messages that follow these formats:
+When this setting is on, TabbyChat will attempt to discover existing chat channels by assuming a particular message format, partially configured by the delimiter settings in this menu.  When a new chat channel is discovered, a new [tab](Tabs) is created for that channel, and matching messages will be displayed there.
+
+When this setting is off, TabbyChat will no longer create new tabs unless explicitly told to.  TabbyChat will continue to scan incoming messages according to the delimiter settings for specified chat channels, but only to direct chat to currently-existing [tabs](Tabs); newly-discovered chat channels will be ignored.
+
+#### Auto-search for new PMs
+***
+TabbyChat can also attempt to catch private messages by checking for messages that follow these formats:
 * **[OtherPlayer -> me]** and **[me -> OtherPlayer]**
 * **From OtherPlayer:** and **To OtherPlayer:**
 * **OtherPlayer whispers to you** and **You whisper to OtherPlayer**
 * **[OtherPlayer->MyName]** and **[MyName->OtherPlayer]**
 Should a private message be discovered, a new [tab](Tabs) will be created with the other player's name, and that [tab](Tabs) will have a pre-defined chat [command prefix](Tabs#tab-settings) of "/msg OtherPlayer ".
-
-When this setting is off, TabbyChat will no longer create new tabs unless explicitly told to.  TabbyChat will continue to scan incoming messages according to the delimiter settings for specified chat channels, but only to direct chat to currently-existing [tabs](Tabs).  Newly-discovered chat channels will be ignored, as will private messages.
 
 #### Chat-channel delimiters
 ***
