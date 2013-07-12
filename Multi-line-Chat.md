@@ -11,7 +11,7 @@ Based on the explanation provided thus far, one may be concerned with the user o
 
 If only a single [tab](Tabs) is currently active, and that [tab](Tabs) has a defined [command prefix](Tabs#tab-settings) which occurs at the beginning of the message, TabbyChat will include that same prefix at the beginning of each component sent to the server.
 
-If this is not the case, TabbyChat will check the beginning of the entire message for a `/`, indicating a server command.  If the beginning of the message is found to contain `/msg`, TabbyChat will assume the `/msg Player` command is intended, and will include both `/msg` as well as the word following it at the beginning of each component sent to the server.  If the beginning of the message contains `/` but not `/msg`, TabbyChat will assume it's a simple `/single-words` command, and will include the `/` as well as the word directly after at the beginning of each component.
+If this is not the case, TabbyChat will check the beginning of the entire message for a `/`, indicating a server command.  If the beginning of the message is found to contain `/msg`, TabbyChat will assume the `/msg Player` command is intended, and will include both `/msg` as well as the word following it at the beginning of each component sent to the server.  If the beginning of the message contains `/` but not `/msg`, TabbyChat will assume it's a simple `/single-word` command, and will include the `/` as well as the word directly after at the beginning of each component.
 
 
 #### Mouse/Keyboard interaction
