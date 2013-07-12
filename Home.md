@@ -27,8 +27,8 @@ Custom filters allow the user to tell TabbyChat to perform various actions when 
 * Force [Unicode font rendering](wiki/Unicode-Rendering)
 * Interactive scroll bar
 * Dynamically movable/resizable chat box
-* Customize the number of messages retained (displayed) for each [tab](wiki/Tabs)
-* Customize the length of time a message remains on-screen during normal gameplay
+* Customize the [number of messages retained](wiki/Advanced-Settings#chat-history-to-retain) (displayed) for each [tab](wiki/Tabs)
+* Customize the [length of time a message remains on-screen](wiki/Advanced-Settings#chat-fade-time) during normal gameplay
 * Each tab can have a ['command prefix'](wiki/Tabs#tab-settings) that can be applied to your messages
 * Multi-line chat with configurable transmission delay
 * New mouse controls and Key-binds added for interacting with TabbyChat
@@ -39,7 +39,7 @@ All TabbyChat settings are accessed and managed through the graphical settings i
 * [General settings](wiki/General-Settings)
 * [Server settings](wiki/Server-Settings)
 * Custom Filter management
-* Advanced settings
+* [Advanced settings](wiki/Advanced-Settings)
 * [Chat Channel settings](wiki/Tabs#tab-settings)
 
 ## Mouse/Keyboard Controls
