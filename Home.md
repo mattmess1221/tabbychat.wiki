@@ -30,7 +30,7 @@ Custom filters allow the user to tell TabbyChat to perform various actions when 
 * Customize the [number of messages retained](wiki/Advanced-Settings#chat-history-to-retain) (displayed) for each [tab](wiki/Tabs)
 * Customize the [length of time a message remains on-screen](wiki/Advanced-Settings#chat-fade-time) during normal gameplay
 * Each tab can have a ['command prefix'](wiki/Tabs#tab-settings) that can be applied to your messages
-* Multi-line chat with configurable transmission delay
+* [Multi-line chat](wiki/Multi-line-Chat) with [configurable transmission delay](Advanced-Settings#multi-chat-send-delay)
 * New mouse controls and Key-binds added for interacting with TabbyChat
 
 ## Settings Interface
