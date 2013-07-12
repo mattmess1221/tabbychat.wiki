@@ -17,6 +17,7 @@ TabbyChat can also attempt to catch private messages by checking for messages th
 * **From OtherPlayer:** and **To OtherPlayer:**
 * **OtherPlayer whispers to you** and **You whisper to OtherPlayer**
 * **[OtherPlayer->MyName]** and **[MyName->OtherPlayer]**
+
 Should a private message be discovered, a new [tab](Tabs) will be created with the other player's name, and that [tab](Tabs) will have a pre-defined chat [command prefix](Tabs#tab-settings) of "/msg OtherPlayer ".
 
 #### Chat-channel delimiters
