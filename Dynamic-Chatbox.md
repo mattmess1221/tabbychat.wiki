@@ -25,3 +25,5 @@ Additionally, the user can click anywhere in the scroll area to set the scroll b
 ####Additional notes
 ***
 The size and location of the chatbox is stored alongside the [Advanced settings](Advanced-Settings), and will be re-applied the next time TabbyChat is loaded.  If, for some reason, the chatbox display becomes problematic (inaccessible off-screen), these settings can be changed inside that settings file, or the settings file can be deleted altogether to revert back to the defaults.
+
+The 'Unfocused Height' setting in the [Advanced settings](Advanced-Settings) menu defines the percentage of the Focused chatbox height to use as the maximum height of the Unfocused chatbox.  'Focused' refers to the full chatbox displayed while the chat interface and input area are active, usually achieved by hitting <t> or </>, and 'Unfocused' refers to all other times, such as normal gameplay, when only the more-recent chat messages are displayed.  When unfocused, the chatbox will contain recent chat messages which eventually fade away.  However, if many new messages are received at once, only those that will fit within the 'Unfocused Height' setting will be displayed.
