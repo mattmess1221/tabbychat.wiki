@@ -1,6 +1,6 @@
 The 'Advanced' settings menu contains configuration options that allow the user to further tweak their interaction with chat.  New users can generally ignore this screen safely, as TabbyChat should function just fine without any changes here.
 
-The advanced settings are saved in a file called 'advanced.cfg', which can typically be found in .minecraft/config/tabbychat.
+The advanced settings are saved in a file called 'advanced.cfg', which can typically be found in _.minecraft/config/tabbychat_.
 
 ![Advanced Settings](http://i.imgur.com/6heQPCV.png)
 
