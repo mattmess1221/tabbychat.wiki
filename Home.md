@@ -43,3 +43,11 @@ All TabbyChat settings are accessed and managed through the graphical settings i
 * [Chat Channel settings](wiki/Tabs#tab-settings)
 
 ## Mouse/Keyboard Controls
+* Shift+Left-click on the master tab to access TabbyChat's settings
+* Shift+Left-click on any other (tab)[wiki/Tabs] to delete it
+* Right-click on any (tab)[wiki/Tabs] besides the master to access its [Chat Channel settings](wiki/Tabs#tab-settings)
+* Left-click on any (tab)[wiki/Tabs] to activate it (display its message contents)
+* Control+Left-click on a (tab)[wiki/Tabs] to activate or deactivate additional (tabs)[wiki/Tabs]  _Note that this can also be used to hide the display of chat by deactivating all tabs_
+* Control+Tab will activate the next (tab)[wiki/Tabs] (if only one (tab)[wiki/Tabs] is currently active)
+* Control+Shift+Tab will activate the previous (tab)[wiki/Tabs] (if only one (tab)[wiki/Tabs] is currently active)
+* Control+O while the chatbox is focused will open TabbyChat's settings
