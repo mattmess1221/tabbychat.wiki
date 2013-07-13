@@ -18,7 +18,7 @@ See [Multi-line chat](Multi-line-Chat) for more info
 
 #### Unfocused Height
 ***
-See Dynamic chat box for more info
+See [Dynamic chat box](Dynamic-Chatbox#additional-notes) for more info
 
 #### Chat fade time
 ***
