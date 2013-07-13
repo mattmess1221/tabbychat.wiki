@@ -17,10 +17,11 @@ To resize the chatbox, left-click on the resize handle and move the mouse while 
 Apart from changing chatbox size and location through mouse interaction, TabbyChat will automatically change the chatbox size if necessary to keep its edges within the available display size.
 
 ####Interactive scrollbar
+***
 The user can still scroll back through previous chat messages as they could in vanilla - by using the scroll wheel (optionally holding Shift while scrolling to reduce scrolling speed), or by the PageUp/PageDown keys.  A small scrollbar is displayed in the scroll area to the right of the chat area indicating how far back the user is currently viewing.
 
 Additionally, the user can click anywhere in the scroll area to set the scroll bar position, which in turn will set the viewable chat to that point in the chat history.  Alternatively, the user can click on the scroll bar itself and drag the mouse up/down to go backwards/forwards through the chat history.  This behavior may flip vertically for Inverted mode as well.
 
 ####Additional notes
 ***
-The size and location of the chatbox is stored alongside the Advanced settings, and will be re-applied the next time TabbyChat is loaded.  If, for some reason, the chatbox display becomes problematic (inaccessible off-screen), these settings can be changed inside that settings file, or the settings file can be deleted altogether to revert back to the defaults.
+The size and location of the chatbox is stored alongside the [Advanced settings](Advanced-Settings), and will be re-applied the next time TabbyChat is loaded.  If, for some reason, the chatbox display becomes problematic (inaccessible off-screen), these settings can be changed inside that settings file, or the settings file can be deleted altogether to revert back to the defaults.
