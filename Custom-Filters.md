@@ -38,11 +38,10 @@ When this option is enabled, TabbyChat will apply the filter expression in a man
 
 ####Expression
 ***
-This is the **single most important setting** for a custom filter.  The text box here contains the Regular Expression (in conventional Java syntax) which should be applied to each incoming message in order to locate a match for the filter. (See [Notes](#Notes), [Reference](#Reference))
+This is the **single most important setting** for a custom filter.  The text box here contains the Regular Expression (in conventional Java syntax) which should be applied to each incoming message in order to locate a match for the filter. (See [Notes](Custom-Filters#notes), [Reference](Custom-Filters#reference))
 
 
 ##Notes
-***
 1. In order to provide predictable and sensible behavior, some options may be disabled depending on the state of other options.  Here is a list of situations where some options are disabled:
 * An 'Inverse' match filter cannot have highlighting applied, and vice-versa
 * A filter configured to hide matches also cannot have highlighting applied, nor can it have an audio notification defined.
@@ -53,7 +52,7 @@ This is the **single most important setting** for a custom filter.  The text box
 
 3. When defining a filter that hides its matches from chat, users may find their continued presence in the master tab undesirable if they find themselves typically watching the contents of the [master tab](Tabs).  In this case, desired functionality can be obtained by making a 'copy' of the [master tab](Tabs).  This can be achieved by defining a filter to send its matches to a new tab with the expression <.*> (as shown in the screenshot) which will match every message.  However, messages that match a 'hide matches' filter will not be displayed in this copy as they would be in the [master tab](Tabs), making this copy a more desirable [tab](Tabs) for chat-watching.
 
-4. When crafting a filter expression, beware that some characters have special meaning in Regular Expression syntax.  For instance, brackets <[]> are used to define a character 'class' or 'set' inside an expression.  An example of a character set would be <[d-g]>, which in a regular expression match a single occurrence of either d, e, f, or g.  If a user is attempting to match an occurrence of those special characters, they must be 'escaped' by preceding them with a backslash.  See [Reference](#Reference) for more information on which characters constitute 'special' characters.
+4. When crafting a filter expression, beware that some characters have special meaning in Regular Expression syntax.  For instance, brackets <[]> are used to define a character 'class' or 'set' inside an expression.  An example of a character set would be <[d-g]>, which in a regular expression match a single occurrence of either d, e, f, or g.  If a user is attempting to match an occurrence of those special characters, they must be 'escaped' by preceding them with a backslash.  See [Reference](Custom-Filters#reference) for more information on which characters constitute 'special' characters.
 
 
 ##Reference
