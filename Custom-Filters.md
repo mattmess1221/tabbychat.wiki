@@ -4,6 +4,8 @@ The collection of custom filters for a server are saved in a file called 'filter
 
 ![Filter Interface](http://i.imgur.com/2N0YTPE.png)
 
+The New/Delete buttons located to the bottom-left of the filter window are used to create a new filter or delete the currently-displayed filter, respectively.
+
 ####Filter Name
 ***
 The name given to a filter.  The only purpose to this name is to help the user remember the purpose or function of the filter itself.
@@ -16,7 +18,7 @@ When an incoming chat message matches a filter, these options are some of severa
 
 ####Hide matches from chat
 ***
-When this option is enabled, incoming messages that match the filter will only be displayed in the master tab, and will not appear in any other tabs.  (See Notes)
+When this option is enabled, incoming messages that match the filter will only be displayed in the master tab, and will not appear in any other tabs.  (See [Notes](#Notes))
 
 ####Highlight matches
 ***
@@ -36,10 +38,24 @@ When this option is enabled, TabbyChat will apply the filter expression in a man
 
 ####Expression
 ***
-This is the **single most important setting** for a custom filter.  The text box here contains the Regular Expression (in conventional Java syntax) which should be applied to each incoming message in order to locate a match for the filter. (See Notes, References)
+This is the **single most important setting** for a custom filter.  The text box here contains the Regular Expression (in conventional Java syntax) which should be applied to each incoming message in order to locate a match for the filter. (See [Notes](#Notes), [Reference](#Reference))
 
 
 ##Notes
 ***
-In order to provide predictable and sensible behavior, some options may be disabled depending on the state of other options.  Here is a list of situations where some options are disabled:
-* 
+1. In order to provide predictable and sensible behavior, some options may be disabled depending on the state of other options.  Here is a list of situations where some options are disabled:
+* An 'Inverse' match filter cannot have highlighting applied, and vice-versa
+* A filter configured to hide matches also cannot have highlighting applied, nor can it have an audio notification defined.
+* Hiding matches and sending matches to a tab cannot be used together.
+* Sending matches to a named tab and to all tabs cannot be used together.
+
+2. Highlighting is applied to the entire portion of the incoming message that matches the filter expression.  Moreover, any highlighting/formatting codes which existed prior in the to-be-highlighted region will be removed, and potentially re-applied at the end of the highlighted region if appropriate.
+
+3. When defining a filter that hides its matches from chat, users may find their continued presence in the master tab undesirable if they find themselves typically watching the contents of the [master tab](Tabs).  In this case, desired functionality can be obtained by making a 'copy' of the [master tab](Tabs).  This can be achieved by defining a filter to send its matches to a new tab with the expression <.*> (as shown in the screenshot) which will match every message.  However, messages that match a 'hide matches' filter will not be displayed in this copy as they would be in the [master tab](Tabs), making this copy a more desirable [tab](Tabs) for chat-watching.
+
+4. When crafting a filter expression, beware that some characters have special meaning in Regular Expression syntax.  For instance, brackets <[]> are used to define a character 'class' or 'set' inside an expression.  An example of a character set would be <[d-g]>, which in a regular expression match a single occurrence of either d, e, f, or g.  If a user is attempting to match an occurrence of those special characters, they must be 'escaped' by preceding them with a backslash.  See [Reference](#Reference) for more information on which characters constitute 'special' characters.
+
+
+##Reference
+1. [Regular Expression Basic Syntax](http://www.regular-expressions.info/reference.html) reference, including special characters and constructs.
+2. [Regular Expression Test Page for Java](http://www.regexplanet.com/advanced/java/index.html) at regexplanet.com: Allows you to provide a test expression and test input to see detailed information on how your expression is applied, and what specifically it matches.
