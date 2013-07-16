@@ -18,7 +18,7 @@ When an incoming chat message matches a filter, these options are some of severa
 
 ####Hide matches from chat
 ***
-When this option is enabled, incoming messages that match the filter will only be displayed in the master tab, and will not appear in any other tabs.  (See [Notes](#Notes))
+When this option is enabled, incoming messages that match the filter will only be displayed in the master tab, and will not appear in any other tabs.  (See [Notes](#notes))
 
 ####Highlight matches
 ***
