@@ -11,12 +11,12 @@ The primary feature of TabbyChat is to organize chat messages into different cha
 
 ##### Custom Filters
 
-Custom filters allow the user to tell TabbyChat to perform various actions when a chat message matches the defined Regular Expression.  These actions include the following:
-* Highlight the matching text (with color and/or formatting)
-* Play a notification sound
+[Custom filters](wiki/Custom-Filters) allow the user to tell TabbyChat to perform various actions when a chat message matches the defined Regular Expression.  These actions include the following:
+* [Highlight](wiki/Custom-Filters#highlight-matches) the matching text (with color and/or formatting)
+* Play a [notification sound](wiki/Custom-Filters#audio-notification)
 * Send the message to a specific [tab](wiki/Tabs)
 * Send the message to all [tabs](wiki/Tabs)
-* Prevent the message from displaying
+* [Prevent the message from displaying](wiki/Custom-Filters#hide-matches-from-chat)
 
 ## Additional Features
 
@@ -38,7 +38,7 @@ Custom filters allow the user to tell TabbyChat to perform various actions when 
 All TabbyChat settings are accessed and managed through the graphical settings interface.  These settings are split into the following categories:
 * [General settings](wiki/General-Settings)
 * [Server settings](wiki/Server-Settings)
-* Custom Filter management
+* [Custom Filter](wiki/Custom-Filters) management
 * [Advanced settings](wiki/Advanced-Settings)
 * [Chat Channel settings](wiki/Tabs#tab-settings)
 
