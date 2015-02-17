@@ -33,3 +33,7 @@ This field should contain a comma-separated list of chat channel names for which
 #### Ignored channels
 ***
 Similarly to Default channels, this should contain a list of comma-separated channel names.  This functionality is primarily used when [Auto-search](Server-Settings#auto-search-for-new-channels) is on.  Channels listed here will be ignored if the Auto-search discovers them as a new channel (Note: in many cases, these aren't actually channels, but instead broadcasts, announcements, etc.)
+
+### Custom PM Regex
+***
+This is a special filter used with servers with non-standard PM formats. To me handles incoming message, which from me handles outgoing. Use the provided text boxes to input your custom pattern. You can use {$player} to represent the player name.
